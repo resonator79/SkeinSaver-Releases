@@ -24,8 +24,8 @@ links every other, and grew into five modes:
 
 ## Download
 
-**[Download the latest release](https://github.com/resonator79/SkeinSaver-Releases/releases/latest)**
-(`Skein-….zip`, about 2.5 MB).
+**[Download Skein from Releases](https://github.com/resonator79/SkeinSaver-Releases/releases)**:
+take `Skein-….zip` (about 2.5 MB) from the newest release.
 
 Needs macOS 14 Sonoma or later, on Apple silicon or Intel. Skein is signed
 and notarized by Apple, so it opens without warnings.
