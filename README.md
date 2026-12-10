@@ -1,10 +1,10 @@
-# Skein
+# SkeinSaver
 
 **A macOS screensaver of light and thread.**
 
 ![The Clifford torus in Nacre: silk ribbons under glass](screenshots/clifford-torus-nacre.jpg)
 
-Skein draws mathematical structures as threads of light, silk ribbons and
+SkeinSaver draws mathematical structures as threads of light, silk ribbons and
 glossy tubes, slowly turning, morphing from one form to the next while the
 camera drifts and racks focus through them. It began as the Hopf fibration,
 a way of filling four-dimensional space with circles where every circle
@@ -24,23 +24,23 @@ links every other, and grew into five modes:
 
 ## Download
 
-**[Download Skein from Releases](https://github.com/resonator79/SkeinSaver-Releases/releases)**:
-take `Skein-….zip` (about 2.5 MB) from the newest release.
+**[Download SkeinSaver from Releases](https://github.com/resonator79/SkeinSaver-Releases/releases)**:
+take `SkeinSaver-….zip` (about 2.5 MB) from the newest release.
 
 Needs macOS 14 Sonoma or later, on Apple silicon or Intel.
 
 ## Install
 
-1. Unzip the download and double-click **Skein.saver**. macOS asks whether
+1. Unzip the download and double-click **SkeinSaver.saver**. macOS asks whether
    to install it for you or for all users.
-2. Choose **Skein** in System Settings > Screen Saver (on macOS 14,
+2. Choose **SkeinSaver** in System Settings > Screen Saver (on macOS 14,
    System Settings > Wallpaper > Screen Saver).
-3. Optional: drag **Skein Preview** into your Applications folder. It plays
+3. Optional: drag **SkeinSaver Preview** into your Applications folder. It plays
    the screensaver in a window with every option beside it, so you can
    try things out live, then click **Use in Screensaver** to keep them.
 
-To remove Skein, delete `Skein.saver` from `~/Library/Screen Savers`
-(or `/Library/Screen Savers` if you installed it for all users), and Skein
+To remove SkeinSaver, delete `SkeinSaver.saver` from `~/Library/Screen Savers`
+(or `/Library/Screen Savers` if you installed it for all users), and SkeinSaver
 Preview from Applications.
 
 ## Gallery
@@ -63,7 +63,7 @@ light travels along the threads, and the camera glides in and out.
 
 ## Options
 
-Open them from the Options button in Screen Saver settings, or in Skein
+Open them from the Options button in Screen Saver settings, or in SkeinSaver
 Preview.
 
 - **Scene:** the mode and form (one, or a new one at each change), how
@@ -79,13 +79,13 @@ Preview.
   depth haze.
 - **Quality:** 240 to 960 circles, 30 or 60 fps.
 
-The Options panel shows what your choices cost on your Mac's graphics. Skein
+The Options panel shows what your choices cost on your Mac's graphics. SkeinSaver
 is light on the CPU (a few percent of one core): everything is drawn on the
 GPU. On battery or in Low Power Mode it holds itself to 30 fps.
 
 If the Options button does nothing (it can fail on macOS 26 Tahoe for
 screensavers not made by Apple), quit System Settings and try again, or set
-things up in Skein Preview and click **Use in Screensaver**.
+things up in SkeinSaver Preview and click **Use in Screensaver**.
 
 ## Feedback
 
