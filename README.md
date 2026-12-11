@@ -31,17 +31,22 @@ Needs macOS 14 Sonoma or later, on Apple silicon or Intel.
 
 ## Install
 
-1. Unzip the download and double-click **SkeinSaver.saver**. macOS asks whether
-   to install it for you or for all users.
-2. Choose **SkeinSaver** in System Settings > Screen Saver (on macOS 14,
-   System Settings > Wallpaper > Screen Saver).
-3. Optional: drag **SkeinSaver Preview** into your Applications folder. It plays
-   the screensaver in a window with every option beside it, so you can
-   try things out live, then click **Use in Screensaver** to keep them.
+1. Unzip the download and open **Install SkeinSaver**, then click **Install**.
+   It puts the screensaver in your Screen Savers folder and SkeinSaver Preview
+   in Applications, replacing any older copies, and restarts macOS's
+   screensaver helper so a new version is used straight away.
+2. Choose **SkeinSaver** in System Settings > Screen Saver. From macOS 26
+   Tahoe on, Screen Saver is a button in System Settings > Wallpaper. The
+   installer offers to open the right page.
+3. SkeinSaver Preview plays the screensaver in a window with every option
+   beside it, so you can try things out live, then click **Use in
+   Screensaver** to keep them.
+
+To update, download the new version and run its installer.
 
 To remove SkeinSaver, delete `SkeinSaver.saver` from `~/Library/Screen Savers`
-(or `/Library/Screen Savers` if you installed it for all users), and SkeinSaver
-Preview from Applications.
+(and from `/Library/Screen Savers` if an older version was installed for all
+users), and SkeinSaver Preview from Applications.
 
 ## Gallery
 
