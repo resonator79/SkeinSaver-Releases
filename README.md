@@ -41,7 +41,7 @@ links every other, and grew into eleven modes:
 ## Download
 
 **[Download SkeinSaver from Releases](https://github.com/resonator79/SkeinSaver-Releases/releases)**:
-take `SkeinSaver-….zip` (about 2.5 MB) from the newest release.
+take `SkeinSaver-….zip` (about 4 MB) from the newest release.
 
 Needs macOS 14 Sonoma or later, on Apple silicon or Intel.
 
