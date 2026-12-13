@@ -8,7 +8,7 @@ SkeinSaver draws mathematical structures as threads of light, silk ribbons and
 glossy tubes, slowly turning, morphing from one form to the next while the
 camera drifts and racks focus through them. It began as the Hopf fibration,
 a way of filling four-dimensional space with circles where every circle
-links every other, and grew into five modes:
+links every other, and grew into eleven modes:
 
 - **Hopf fibration:** hundreds of interlinked circles from the 3-sphere,
   in fifteen forms, from nested tori to whirlpools and blossoms.
@@ -21,6 +21,22 @@ links every other, and grew into five modes:
   ring, a Hopf link, a trefoil and other knots.
 - **Hopfion of light:** the Hopf fibration as a pulse of light, its knotted
   field lines streaming outward with the light, and back.
+- **Calabi-Yau:** the surfaces z₁ⁿ + z₂ⁿ = 1, as Andrew Hanson drew the
+  quintic, the slice of the shape string theory curls its extra dimensions
+  into, with comets running along the curves.
+- **Knot fibrations:** surfaces whose whole edge is a knot, filling space
+  round it like the pages of a book round its spine, each page sweeping
+  into the next.
+- **Stellarator:** the magnetic field of the twisted fusion machine, its
+  field lines traced live through nested surfaces, magnetic islands and a
+  chaotic edge.
+- **Minimal surfaces:** soap films, from the catenoid and helicoid to
+  Scherk's and Richmond's surfaces, bending without stretching.
+- **Quaternion Julia sets:** four-dimensional fractals cut by a slowly
+  turning slice, as a solid in any finish or as contour strands.
+- **Hyperbolic honeycombs:** a flight through cubes, dodecahedra,
+  icosahedra and hexagons packed into curved space where they could never
+  fit in flat space.
 
 ## Download
 
@@ -60,8 +76,14 @@ users), and SkeinSaver Preview from Applications.
 | The 24-cell as glazed ceramic tubes | Rössler attractor, ribbons |
 | ![Field lines around a ring of current](screenshots/field-lines-spring.jpg) | ![Glowing threads and glass shells](screenshots/glowing-threads.jpg) |
 | Field lines coiling round a ring of current | Nested tori: glowing threads and glass, Glacier |
-| ![A Hopf link in the Christmas palette](screenshots/christmas.jpg) | |
-| Hopf link, Christmas palette | |
+| ![A Hopf link in the Christmas palette](screenshots/christmas.jpg) | ![The 120-cell as a glass foam](screenshots/polytope-glass-foam.jpg) |
+| Hopf link, Christmas palette | The 120-cell as a glass foam, a pane in every face |
+| ![The quintic Calabi-Yau surface](screenshots/calabi-yau-quintic.jpg) | ![The trefoil's knot fibration in ribbons](screenshots/knot-fibration-trefoil.jpg) |
+| Calabi-Yau quintic, satin tubes | The trefoil's fibration, ribbons |
+| ![A stellarator's field lines in glass](screenshots/stellarator-glass.jpg) | ![Enneper's minimal surface](screenshots/minimal-enneper.jpg) |
+| A stellarator's field lines, glass tubes | Enneper's minimal surface, tubes |
+| ![The Dragon quaternion Julia set in glass](screenshots/julia-dragon-glass.jpg) | ![The dodecahedral hyperbolic honeycomb](screenshots/honeycomb-dodecahedra.jpg) |
+| The Dragon Julia set, solid glass | Hyperbolic honeycomb of dodecahedra {5,3,4} |
 
 Still frames don't show the motion: everything turns, breathes and morphs,
 light travels along the threads, and the camera glides in and out.
@@ -78,7 +100,7 @@ Preview.
   you're seeing.
 - **Threads:** plain light, shaded wire, silk ribbons, or solid tubes:
   noodles, crawling worms or twisted rope, in a finish of your choice
-  (glossy, satin, ceramic, metal or pearl).
+  (glossy, satin, ceramic, metal, pearl or glass).
 - **Effects:** pulses and comets of light travelling along the threads,
   sparkle, colour waves, glass shells, bloom, light trails, a lens finish,
   depth haze.
