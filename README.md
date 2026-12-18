@@ -8,7 +8,7 @@ SkeinSaver draws mathematical structures as threads of light, silk ribbons and
 glossy tubes, slowly turning, morphing from one form to the next while the
 camera drifts and racks focus through them. It began as the Hopf fibration,
 a way of filling four-dimensional space with circles where every circle
-links every other, and grew into eleven modes:
+links every other, and grew into fourteen modes:
 
 - **Hopf fibration:** hundreds of interlinked circles from the 3-sphere,
   in fifteen forms, from nested tori to whirlpools and blossoms.
@@ -37,11 +37,20 @@ links every other, and grew into eleven modes:
 - **Hyperbolic honeycombs:** a flight through cubes, dodecahedra,
   icosahedra and hexagons packed into curved space where they could never
   fit in flat space.
+- **Lissajous braids:** closed curves woven into knots, cages and flowers.
+- **Spherical harmonics:** waves on a sphere, turning as lobes, petals and
+  lanterns.
+- **Standing waves:** the patterns on vibrating plates and drums, with the
+  lines that stay still picked out.
+
+**Journeys** move from scene to scene with a gentle fade: Resonance, Threads
+of light, Glass atlas, or a Grand tour of all fourteen modes. Or make your
+own in SkeinSaver Preview with **My journey**.
 
 ## Download
 
 **[Download SkeinSaver from Releases](https://github.com/resonator79/SkeinSaver-Releases/releases)**:
-take `SkeinSaver-….zip` (about 4 MB) from the newest release.
+take `SkeinSaver-….zip` (about 4.5 MB) from the newest release.
 
 Needs macOS 14 Sonoma or later, on Apple silicon or Intel.
 
@@ -84,6 +93,10 @@ users), and SkeinSaver Preview from Applications.
 | A stellarator's field lines, glass tubes | Enneper's minimal surface, tubes |
 | ![The Dragon quaternion Julia set in glass](screenshots/julia-dragon-glass.jpg) | ![The dodecahedral hyperbolic honeycomb](screenshots/honeycomb-dodecahedra.jpg) |
 | The Dragon Julia set, solid glass | Hyperbolic honeycomb of dodecahedra {5,3,4} |
+| ![Lissajous braids: harmonic knots in pearl](screenshots/braid-harmonic-knots.jpg) | ![A spherical harmonic starburst in glass](screenshots/harmonics-starburst-glass.jpg) |
+| Lissajous braids: harmonic knots 2∶3∶5, pearl tubes | Spherical harmonics: starburst, glass tubes |
+| ![Standing waves on a lattice plate](screenshots/standing-waves-lattice.jpg) | |
+| Standing waves: the still lines of a lattice | |
 
 Still frames don't show the motion: everything turns, breathes and morphs,
 light travels along the threads, and the camera glides in and out.
@@ -93,21 +106,25 @@ light travels along the threads, and the camera glides in and out.
 Open them from the Options button in Screen Saver settings, or in SkeinSaver
 Preview.
 
+- **Preset:** Simple, Balanced or Showcase, a starting point for the rest.
+- **Playback:** one mode, or a journey (Resonance, Threads of light, Glass
+  atlas, Grand tour, or your own).
 - **Scene:** the mode and form (one, or a new one at each change), how
   long each form holds, motion speed, palette (ten of them, including
   Christmas; or a new one with each form; or one that follows the time of
-  day), brightness, and, in the Hopf mode, captions that explain the maths
-  you're seeing.
-- **Threads:** plain light, shaded wire, silk ribbons, or solid tubes:
-  noodles, crawling worms or twisted rope, in a finish of your choice
-  (glossy, satin, ceramic, metal, pearl or glass).
-- **Effects:** pulses and comets of light travelling along the threads,
-  sparkle, colour waves, glass shells, bloom, light trails, a lens finish,
-  depth haze.
-- **Quality:** 240 to 960 circles, 30 or 60 fps.
+  day), brightness, occasional camera moves, and, in the Hopf mode,
+  captions that explain the maths you're seeing.
+- **Appearance:** the strands (plain light, shaded wire, silk ribbons, or
+  solid tubes: noodles, crawling worms or twisted rope) in a material of
+  your choice (glossy, satin, ceramic, metal, pearl or glass); pulses and
+  comets of light travelling along them, sparkle, colour waves, light-up
+  transitions; glass shells, and glass faces on the 4D polytopes; bloom,
+  light trails, depth haze.
+- **Performance:** how much detail, 30 or 60 fps.
 
-The Options panel shows what your choices cost on your Mac's graphics. SkeinSaver
-is light on the CPU (a few percent of one core): everything is drawn on the
+Each mode shows only the controls that apply to it, with a short
+description of what it draws. The Performance section estimates what your
+choices cost on your Mac's graphics. SkeinSaver is light on the CPU (a few percent of one core): everything is drawn on the
 GPU. On battery or in Low Power Mode it holds itself to 30 fps.
 
 If the Options button does nothing (it can fail on macOS 26 Tahoe for
